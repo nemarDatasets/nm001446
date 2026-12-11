@@ -26,7 +26,7 @@
   "SourceDatasets": [
     {
       "URL": "https://datadryad.org/dataset/doi:10.5061/dryad.x0k6djj1h",
-      "DOI": "doi:10.5061/dryad.x0k6djj1h",
+      "DOI": "10.5061/dryad.x0k6djj1h",
       "Version": "6"
     }
   ],
@@ -35,5 +35,6 @@
     "https://doi.org/10.1038/s41591-026-04530-3",
     "https://doi.org/10.1101/2025.07.02.25330310",
     "https://github.com/nptl-stanford/array-paper"
-  ]
+  ],
+  "Version": "1.0.0"
 }

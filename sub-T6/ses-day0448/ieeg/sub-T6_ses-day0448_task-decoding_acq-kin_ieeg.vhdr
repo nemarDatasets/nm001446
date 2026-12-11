@@ -1,1 +1,20 @@
-/annex/objects/SHA256E-s475--8e1aa2c987ed694c0a4337147fd5ae55e3ddaa6a13338e78c47d05093fe3c91d.vhdr
+Brain Vision Data Exchange Header File Version 1.0
+; Created for NEMAR BIDS iEEG archive (scrubbed)
+
+[Common Infos]
+Codepage=UTF-8
+DataFile=sub-T6_ses-day0448_task-decoding_acq-kin_ieeg.eeg
+MarkerFile=sub-T6_ses-day0448_task-decoding_acq-kin_ieeg.vmrk
+DataFormat=BINARY
+DataOrientation=MULTIPLEXED
+NumberOfChannels=4
+SamplingInterval=10000.000000
+
+[Binary Infos]
+BinaryFormat=IEEE_FLOAT_32
+
+[Channel Infos]
+Ch1=cursor_x,,1,
+Ch2=cursor_y,,1,
+Ch3=target_x,,1,
+Ch4=target_y,,1,

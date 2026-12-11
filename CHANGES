@@ -1,0 +1,2 @@
+1.0.0 2026-12-11
+  - Initial BIDS-iEEG derivative conversion of the 20-year BrainGate Utah-array corpus (14 participants, 5,944 recordings, 483.8519 unique h) from Dryad 10.5061/dryad.x0k6djj1h.

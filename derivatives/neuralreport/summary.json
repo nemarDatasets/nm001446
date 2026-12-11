@@ -1,7 +1,7 @@
 {
   "qc_passed": true,
-  "generated_at": "2026-12-11T16:34:51+00:00",
-  "dataset_id": "bids",
+  "generated_at": "2026-12-11T21:03:15+00:00",
+  "dataset_id": "nm001446",
   "dataset_title": "Data from: Performance of intracortical microelectrode arrays in people with implanted brain-computer interfaces over a 20-year period",
   "modality": "ieeg",
   "wrapper_class": "NemarBidsIeeg",
@@ -207,7 +207,7 @@
       "study": "NemarBidsIeeg",
       "task": "Other",
       "device": "iEEG",
-      "report": "nemarbidsieeg/nemarbidsieeg_light_20261211T163246Z_validation.html",
+      "report": "nemarbidsieeg/nemarbidsieeg_light_20261211T210156Z_validation.html",
       "snapshot_key": "nemarbidsieeg_light",
       "figures": {},
       "primary": null,
@@ -225,30 +225,30 @@
       ],
       "branches": [],
       "owned": {},
-      "cache_root": "46bd34a65f96d414",
+      "cache_root": "bba62034b0df21b5",
       "complete": true
     },
-    "generated_at": "2026-12-11T16:32:46+00:00",
-    "invocation_id": "3975d32d70bf4540b72a7077ecf5e2c2",
+    "generated_at": "2026-12-11T21:01:56+00:00",
+    "invocation_id": "a09ab80c44b0455f9ecfd675e02cc972",
     "effective_query": "subject_index < 3",
     "projection": null,
     "timings": {
       "schema": 0,
       "extractors": {},
       "sections": {
-        "verdict": 0.00024212896823883057,
-        "overview": 0.0009068846702575684,
-        "data_volume": 0.004168421030044556,
-        "study_overview": 9.012418642640114,
-        "sensor3d": 0.0001513659954071045,
-        "events": 0.10983531177043915,
-        "evoked": 4.1425228118896484e-06,
-        "decoding": 1.9222497940063477e-06,
-        "drop_grid": 1.6689300537109375e-06,
-        "encoding": 1.6689300537109375e-06,
-        "connectivity": 1.7881393432617188e-06,
-        "config": 0.2851301580667496,
-        "runtime": 0.00013412535190582275
+        "verdict": 0.00024005770683288574,
+        "overview": 0.0008480846881866455,
+        "data_volume": 0.0037060827016830444,
+        "study_overview": 6.54737488925457,
+        "sensor3d": 0.0001347064971923828,
+        "events": 0.10698513686656952,
+        "evoked": 4.380941390991211e-06,
+        "decoding": 2.115964889526367e-06,
+        "drop_grid": 1.7434358596801758e-06,
+        "encoding": 1.7285346984863281e-06,
+        "connectivity": 1.4901161193847656e-06,
+        "config": 0.1796395629644394,
+        "runtime": 0.00012987852096557617
       },
       "slurm_jobs": {},
       "slurm_queue": {},
@@ -256,7 +256,7 @@
       "extractor_prepare": {},
       "cluster": "auto",
       "mode": "cached",
-      "recorded_at": "2026-12-11T16:32:46+00:00",
+      "recorded_at": "2026-12-11T21:01:56+00:00",
       "context": {
         "study": "NemarBidsIeeg",
         "task": null,
@@ -264,19 +264,19 @@
         "cluster": "auto",
         "analysis": "aca0b23ef8fc654f420a60fa776eef3d54909f73ee99af30ef9db40ca008236b"
       },
-      "total_s": 21.024626672267914,
-      "accounted_s": 15.107920944690704,
-      "overhead_s": 5.9167057275772095,
+      "total_s": 16.09171748161316,
+      "accounted_s": 12.246684834361076,
+      "overhead_s": 3.845032647252083,
       "phases": {
-        "events loading (Study.run)": 3.2671802639961243,
-        "events url map": 1.730644851922989,
-        "figures build": 0.001685813069343567,
-        "verdict": 0.0004039555788040161,
-        "report + figures": 10.108006060123444
+        "events loading (Study.run)": 3.244405835866928,
+        "events url map": 1.7644051164388657,
+        "figures build": 0.0016150027513504028,
+        "verdict": 0.00037817656993865967,
+        "report + figures": 7.2358807027339935
       },
       "steps": {}
     },
-    "single_file_report": "nemarbidsieeg/nemarbidsieeg_light_20261211T163246Z_validation.single.html"
+    "single_file_report": "nemarbidsieeg/nemarbidsieeg_light_20261211T210156Z_validation.single.html"
   },
   "failures": []
 }
