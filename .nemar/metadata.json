@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Data from: Performance of intracortical microelectrode arrays in people with implanted brain-computer interfaces over a 20-year period",
+  "description": "This dataset contains long-term intracortical recordings from Utah microelectrode arrays implanted in 14 BrainGate clinical trial participants over a 20-year period. It provides 100 Hz binned spike-band power and threshold crossings (-4.5 RMS) from 729 decoding sessions with cursor and target kinematics, plus 2289 per-array yield monitoring segments. The data support analysis of array performance and signal yield over time in people with implanted brain-computer interfaces.",
+  "methods_description": "Intracortical signals recorded at 30 kHz were processed into 10-ms (100 Hz) bins of spike-band power (uV^2) and threshold crossings at -4.5 RMS. Decoding sessions include 2D cursor and target kinematics, and yield sessions are exported per array. Data are in BIDS format with BrainVision files, events, and electrode tables.",
+  "license": "CC0-1.0",
+  "dataset_type": "derivative",
   "authors": {
     "Hahn, Nick": {
       "orcid": "0009-0004-1663-2018",
@@ -46,6 +51,31 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "intracortical recording"
+    },
+    {
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "microelectrode array"
+    },
+    {
+      "term": "Utah array"
+    },
+    {
+      "term": "spike-band power"
+    },
+    {
+      "term": "BrainGate"
+    },
+    {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5061/dryad.x0k6djj1h",
@@ -73,52 +103,22 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Data from: Performance of intracortical microelectrode arrays in people with implanted brain-computer interfaces over a 20-year period",
-  "license": "CC0-1.0",
-  "dataset_type": "derivative",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
   "modalities": [
     "ieeg"
   ],
-  "resource_type_specific": "iEEG Dataset",
   "sizes": [
     "126 GB (11875 files)"
   ],
   "formats": [
     ".eeg",
+    ".html",
     ".json",
     ".md",
     ".tsv",
     ".vhdr",
     ".vmrk"
   ],
-  "description": "This dataset contains intracortical recordings from Utah microelectrode arrays implanted in 14 BrainGate clinical trial participants, collected over a 20-year period. It provides 100 Hz spike-band power and threshold-crossing features with cursor and target kinematics from 729 decoding sessions, plus 2289 per-array yield monitoring segments. The data support analysis of long-term microelectrode array performance and signal yield in brain-computer interfaces.",
-  "methods_description": "Continuous 30 kHz intracortical recordings were reduced to 10-ms (100 Hz) bins of spike-band power (uV^2) and threshold crossings at -4.5 RMS. These were exported in BIDS with BrainVision files, alongside 2D cursor and target kinematics, event files, electrode tables, and per-array yield segments.",
-  "keywords": [
-    {
-      "term": "intracortical recordings"
-    },
-    {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
-    },
-    {
-      "term": "microelectrode arrays"
-    },
-    {
-      "term": "Utah array"
-    },
-    {
-      "term": "spike-band power"
-    },
-    {
-      "term": "BrainGate"
-    },
-    {
-      "term": "long-term signal yield"
-    }
-  ],
-  "source_hash": "dcfd613cc044b5ae7e9f019a42a26c6ec52bbb1ba8e5ea0bd191f6880a274fc1"
+  "source_hash": "09995dbbd34821ddea3f998101128fc75116353b3f24ba85caed4dbda29d48e8"
 }
