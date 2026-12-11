@@ -1,0 +1,39 @@
+{
+  "Name": "Data from: Performance of intracortical microelectrode arrays in people with implanted brain-computer interfaces over a 20-year period",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "derivative",
+  "License": "CC0-1.0",
+  "Authors": [
+    "Hahn, Nick",
+    "Stein, Elias",
+    "BrainGate Consortium",
+    "Donoghue, John",
+    "Simeral, John",
+    "Hochberg, Leigh",
+    "Willett, Francis"
+  ],
+  "Acknowledgements": "We thank the BrainGate clinical trial participants and their families and caregivers. Data redistributed verbatim under CC0-1.0 from Dryad (doi:10.5061/dryad.x0k6djj1h).",
+  "HowToAcknowledge": "Please cite Hahn et al. (2026), Nature Medicine (doi:10.1038/s41591-026-04530-3) and the Dryad dataset Data from: Performance of intracortical microelectrode arrays in people with implanted brain-computer interfaces over a 20-year period (https://datadryad.org/dataset/doi:10.5061/dryad.x0k6djj1h).",
+  "EthicsApprovals": [
+    "Permission was also granted by the Stanford University Institutional Review Board (IRB; protocol #20804), the Mass General Brigham IRB (protocol #2009P000505), Case Western Reserve University IRB, and the Providence VA Healthcare IRB. All research was performed in accordance with relevant guidelines and regulations."
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "BrainGate 20-year Utah-array 100 Hz decoding and yield extraction pipeline",
+      "Description": "10-ms (100 Hz) spike-band power (uV^2) and threshold crossings (-4.5 RMS) with 2D cursor/target kinematics and per-array yield segments derived from 30 kHz intracortical recordings."
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://datadryad.org/dataset/doi:10.5061/dryad.x0k6djj1h",
+      "DOI": "doi:10.5061/dryad.x0k6djj1h",
+      "Version": "6"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://datadryad.org/dataset/doi:10.5061/dryad.x0k6djj1h",
+    "https://doi.org/10.1038/s41591-026-04530-3",
+    "https://doi.org/10.1101/2025.07.02.25330310",
+    "https://github.com/nptl-stanford/array-paper"
+  ]
+}

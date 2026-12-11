@@ -1,0 +1,20 @@
+{
+  "TaskName": "yield",
+  "TaskDescription": "60 s intracortical microelectrode yield-monitoring segment (lateral array, day 247 post-implant, participant T11), -4.5 RMS threshold crossings.",
+  "SamplingFrequency": 100.0,
+  "PowerLineFrequency": 60,
+  "RecordingType": "continuous",
+  "iEEGReference": "Common average reference / pedestal reference",
+  "Manufacturer": "Blackrock Neurotech",
+  "DeviceSerialNumber": "n/a",
+  "SEEGChannelCount": 96,
+  "SoftwareFilters": {
+    "SpikeBandPowerOrThresholdCrossing": {
+      "BandpassHz": [
+        250,
+        5000
+      ],
+      "BinWidthSec": 0.01
+    }
+  }
+}

@@ -1,0 +1,15 @@
+participant_id	age	sex	decoding_sessions	yield_sessions	arrays	post_implant_day_range
+sub-S1	n/a	n/a	0	40	single	28-365
+sub-S2	n/a	n/a	0	32	single	86-544
+sub-S3	n/a	n/a	0	207	single	22-1976
+sub-A1	n/a	n/a	0	48	single	36-288
+sub-T1	n/a	n/a	0	41	single	21-298
+sub-T2	n/a	n/a	42	176	single	21-935
+sub-T3	n/a	n/a	8	87	single	23-422
+sub-T5	n/a	n/a	92	438	lateral,medial	35-2700
+sub-T6	n/a	n/a	124	190	single	27-1211
+sub-T7	n/a	n/a	35	84	lateral,medial	24-545
+sub-T8	n/a	n/a	58	329	lateral,medial	35-1096
+sub-T9	n/a	n/a	117	221	lateral,medial	27-758
+sub-T10	n/a	n/a	57	104	MFG,dPCG	35-364
+sub-T11	n/a	n/a	196	292	lateral,medial	24-1710

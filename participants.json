@@ -1,0 +1,23 @@
+{
+  "participant_id": {
+    "Description": "BrainGate clinical trial participant identifier"
+  },
+  "age": {
+    "Description": "Participant age (set to n/a to preserve clinical trial privacy)"
+  },
+  "sex": {
+    "Description": "Participant sex (set to n/a to preserve clinical trial privacy)"
+  },
+  "decoding_sessions": {
+    "Description": "Number of continuous decoding sessions in decoding_*.tar.gz"
+  },
+  "yield_sessions": {
+    "Description": "Number of yield monitoring sessions in yield_*.tar.gz"
+  },
+  "arrays": {
+    "Description": "Intracortical Utah microelectrode array names"
+  },
+  "post_implant_day_range": {
+    "Description": "Range of days post-implantation"
+  }
+}

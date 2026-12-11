@@ -1,0 +1,15 @@
+{
+  "TaskName": "decoding",
+  "TaskDescription": "2D cursor and target kinematics (MISC channels) synchronized to 100 Hz decoding session.",
+  "SamplingFrequency": 100.0,
+  "PowerLineFrequency": 60,
+  "RecordingDuration": 982.02,
+  "RecordingType": "continuous",
+  "iEEGReference": "n/a",
+  "SoftwareFilters": "n/a",
+  "EEGChannelCount": 0,
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 0,
+  "DBSChannelCount": 0,
+  "MiscChannelCount": 4
+}

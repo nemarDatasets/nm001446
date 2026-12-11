@@ -1,0 +1,20 @@
+{
+  "TaskName": "decoding",
+  "TaskDescription": "Online/offline neural decoding cursor control session (day 538 post-implant, participant T11), spike-band power feature.",
+  "SamplingFrequency": 100.0,
+  "PowerLineFrequency": 60,
+  "RecordingType": "continuous",
+  "iEEGReference": "Common average reference / pedestal reference",
+  "Manufacturer": "Blackrock Neurotech",
+  "DeviceSerialNumber": "n/a",
+  "SEEGChannelCount": 192,
+  "SoftwareFilters": {
+    "SpikeBandPowerOrThresholdCrossing": {
+      "BandpassHz": [
+        250,
+        5000
+      ],
+      "BinWidthSec": 0.01
+    }
+  }
+}
