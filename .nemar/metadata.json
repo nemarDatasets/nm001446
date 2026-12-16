@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data from: Performance of intracortical microelectrode arrays in people with implanted brain-computer interfaces over a 20-year period",
-  "description": "This dataset contains long-term intracortical recordings from Utah microelectrode arrays implanted in 14 BrainGate clinical trial participants over a 20-year period. It provides 100 Hz binned spike-band power and threshold crossings (-4.5 RMS) from 729 decoding sessions with cursor and target kinematics, plus 2289 per-array yield monitoring segments. The data support analysis of array performance and signal yield over time in people with implanted brain-computer interfaces.",
-  "methods_description": "Intracortical signals recorded at 30 kHz were processed into 10-ms (100 Hz) bins of spike-band power (uV^2) and threshold crossings at -4.5 RMS. Decoding sessions include 2D cursor and target kinematics, and yield sessions are exported per array. Data are in BIDS format with BrainVision files, events, and electrode tables.",
+  "description": "This dataset provides derived intracortical recordings from 14 BrainGate clinical trial participants implanted with Utah microelectrode arrays over a 20-year period. It includes 100 Hz spike-band power and -4.5 RMS threshold crossings, along with 2D cursor and target kinematics from 729 decoding sessions and 2289 per-array yield monitoring segments. The data support evaluation of long-term intracortical microelectrode array performance in brain-computer interfaces.",
+  "methods_description": "Spike-band power (uV^2) and threshold crossings (-4.5 RMS) were extracted in 10-ms bins (100 Hz) from 30 kHz intracortical recordings. Decoding sessions are paired with cursor and target kinematics, and per-array yield segments are exported with session-level firing-rate and waveform summary metrics.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -53,27 +53,27 @@
   },
   "keywords": [
     {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+    },
+    {
       "term": "intracortical recording"
     },
     {
-      "term": "brain-computer interface"
-    },
-    {
-      "term": "microelectrode array"
-    },
-    {
-      "term": "Utah array"
+      "term": "Utah microelectrode array"
     },
     {
       "term": "spike-band power"
     },
     {
+      "term": "threshold crossings"
+    },
+    {
       "term": "BrainGate"
     },
     {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+      "term": "long-term array performance"
     }
   ],
   "related_identifiers": [
@@ -118,7 +118,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "09995dbbd34821ddea3f998101128fc75116353b3f24ba85caed4dbda29d48e8"
+  "source_hash": "e5a61c97648edfecaba923df3db161c28a55440e98d215e53d904bfddd89ac4f"
 }
