@@ -36,5 +36,6 @@
     "https://doi.org/10.1101/2025.07.02.25330310",
     "https://github.com/nptl-stanford/array-paper"
   ],
-  "Version": "1.0.0"
+  "Version": "1.0.0",
+  "DatasetDOI": "10.82901/nemar.nm001446"
 }
