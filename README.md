@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001446-blue)](https://doi.org/10.82901/nemar.nm001446)
+
 # Data from: Performance of intracortical microelectrode arrays in people with implanted brain-computer interfaces over a 20-year period
 
 ## Source & License
